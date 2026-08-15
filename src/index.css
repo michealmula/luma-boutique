@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Aref Ruqaa", serif;
+  --font-body: "Tajawal", sans-serif;
+
+  --color-ivory: #fbf6f0;
+  --color-cream: #fffcf8;
+  --color-wine: #6e2438;
+  --color-wine-deep: #4a1826;
+  --color-wine-light: #8a3a4f;
+  --color-gold: #b8935a;
+  --color-gold-light: #d8bd8e;
+  --color-blush: #ecd9cd;
+  --color-blush-light: #f5e9e0;
+  --color-charcoal: #2a211e;
+
+  --shadow-soft: 0 10px 40px -12px rgba(74, 24, 38, 0.18);
+  --shadow-card: 0 8px 30px -10px rgba(74, 24, 38, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-charcoal);
+  background: var(--color-ivory);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-gold-light);
+  color: var(--color-wine-deep);
+}
+
+.flourish {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.flourish svg {
+  width: 64px;
+  height: 12px;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--color-gold-light);
+  border-radius: 999px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
